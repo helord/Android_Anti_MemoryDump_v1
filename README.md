@@ -25,10 +25,7 @@
 
 ```bash
 # 1. Frida로 메모리 덤프
-frida -U -l dump_script.js com.example.anti_memeorydump
-
-# 2. 메모리에서 패스워드 검색
-strings memory.dump | grep "mypassword123"
+python fridump3.py -u <pid> -s
 ```
 
 결과:
